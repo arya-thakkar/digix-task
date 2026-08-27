@@ -15,8 +15,8 @@ A small REST API for managing a task queue, with a real-time WebSocket update wh
 1. Clone the repository and navigate into the project directory:
 
    ```bash
-   git clone <repository-url>
-   cd digix-task-queue
+   git clone https://github.com/arya-thakkar/digix-task.git
+   cd digix-task
    ```
 
 2. Install dependencies:
